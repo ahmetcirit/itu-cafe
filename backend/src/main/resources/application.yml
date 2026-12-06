@@ -1,0 +1,39 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: itu-cafe-backend
+
+  # In-memory H2: all data is lost when the application stops.
+  datasource:
+    url: jdbc:h2:mem:itucafe;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+  # H2 web console: http://localhost:8080/h2-console  (JDBC URL: jdbc:h2:mem:itucafe, user: sa, no password)
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  # On every startup: first the DDL scripts create the tables,
+  # then the DML scripts insert the demo users and the coffee menu.
+  sql:
+    init:
+      mode: always
+      encoding: UTF-8
+      schema-locations:
+        - classpath:db/scripts/ddl/01_create_users.sql
+        - classpath:db/scripts/ddl/02_create_coffees.sql
+        - classpath:db/scripts/ddl/03_create_purchases.sql
+      data-locations:
+        - classpath:db/scripts/dml/01_insert_users.sql
+        - classpath:db/scripts/dml/02_insert_coffees.sql
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
+    show-sql: false
