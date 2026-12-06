@@ -1,0 +1,44 @@
+# ---------- Java / Maven ----------
+backend/target/
+*.class
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+
+# ---------- Node / Vite ----------
+node_modules/
+frontend/dist/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Logs ----------
+logs/
+*.log
+
+# ---------- Environment and secrets ----------
+.env
+.env.*
+!.env.example
+
+# ---------- IDE ----------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+!.vscode/extensions.json
+.settings/
+.project
+.classpath
+.factorypath
+*.swp
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Claude Code (personal settings only; shared .claude/ files are committed) ----------
+.claude/settings.local.json
