@@ -32,4 +32,10 @@ description: Use when adding or changing a REST endpoint or a business rule in t
 
 ## Lessons learned
 
-_None yet. When a review catches a mistake, add one line here so it does not happen again._
+When a review catches a mistake, add one line here so it does not happen again.
+
+- After a JPA `@Modifying` update query, entities already loaded in the same transaction keep their old values.
+  Use `@Modifying(clearAutomatically = true)` or load the entity again before you build the response,
+  or the response shows a stale balance.
+- Money in responses always has two decimals, like the prices from the database. `BigDecimal.ZERO` is sent
+  as `0`; use `new BigDecimal("0.00")` for a free item.

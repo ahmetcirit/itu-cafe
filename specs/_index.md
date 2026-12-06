@@ -5,7 +5,7 @@ Read this file first. Then read **only** the files listed for your task, not the
 | Task | Read |
 |------|------|
 | Business rules: users, menu, purchases, stars | `loyalty-rules.md` |
-| The free coffee reward (10 stars) | `rewards-analysis.md`, `loyalty-rules.md` |
+| The free coffee reward (10 stars) | `rewards-analysis.md`, `loyalty-rules.md`, `backend.md`, `endpoints.md`, `database.md` |
 | New or changed REST endpoint | `endpoints.md`, `backend.md` |
 | Service, entity, repository or error handling change | `backend.md` |
 | New table, column, index or demo data | `database.md` |

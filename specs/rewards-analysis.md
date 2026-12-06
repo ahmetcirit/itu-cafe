@@ -21,11 +21,12 @@ Reward regular customers. Students collect stars with every paid coffee and can 
    Nothing is saved and the balance does not change.
 6. **Never negative.** The balance can never go below 0, even if the user clicks twice quickly.
    With 10 stars, two quick redeem requests give exactly one free coffee.
-7. **Same checks as a purchase.** Unknown user or inactive coffee is rejected the same way as today.
+7. **Same checks as a purchase, first.** Unknown user or inactive coffee is rejected the same way as today.
+   These checks run before any star is taken, so a rejected request never changes the balance.
 8. **History.** A free coffee appears in the order history, clearly marked as a reward,
    showing that it used 10 stars.
-9. **Progress.** The café page shows how close the user is to the next free coffee,
-   for example "3 more stars to a free coffee", and makes it obvious when one is available.
+9. **Progress.** Below 10 stars, the café page shows how many stars are missing,
+   for example "3 more stars to a free coffee". At 10 stars or more, it shows that a free coffee is ready.
 
 ## Acceptance criteria
 
@@ -38,6 +39,7 @@ Reward regular customers. Students collect stars with every paid coffee and can 
 | 5 | a user with 10 stars | they redeem an inactive coffee | it is rejected as not found, the balance stays 10 |
 | 6 | a user with 0 stars | they buy a paid coffee | they earn 1 star, as before |
 | 7 | a user with 7 stars | they open the café page | they see "3 more stars to a free coffee" |
+| 8 | a user with 13 stars | they open the café page | they see that a free coffee is ready |
 
 ## Out of scope
 

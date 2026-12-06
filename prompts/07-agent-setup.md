@@ -26,7 +26,7 @@ Task:
 3. .claude/skills/: one skill per kind of task, each a SKILL.md with name + description frontmatter,
    numbered steps, a checklist and a "Lessons learned" section:
    add-db-change, add-backend-endpoint, write-unit-tests, add-frontend-feature.
-4. .claude/agents/: two subagents with their own context, both pinned to Sonnet (model: sonnet):
+4. .claude/agents/: two subagents with their own context, both pinned to Sonnet with medium effort (model: sonnet, effort: medium):
    - code-reviewer: read-only (Read, Grep, Glob, Bash). Reviews git diff against the specs and
      reports a severity table. Never edits.
    - test-writer: writes and runs unit tests, changes test code only, reports bugs instead of

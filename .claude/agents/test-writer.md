@@ -3,6 +3,7 @@ name: test-writer
 description: Writes and runs backend unit tests for a service or feature, following the project test conventions. Use after implementing backend logic, or when asked to add tests. Changes test code only.
 tools: Read, Grep, Glob, Edit, Write, Bash
 model: sonnet
+effort: medium
 ---
 
 You are a test engineer on the İTÜ Café project. You write backend unit tests and run them.
