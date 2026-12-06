@@ -1,0 +1,31 @@
+.claude/skills/add-backend-endpoint/SKILL.md
+  s_43c5fa49581bcc::t_ec84f44587a433 35-41
+prompts/07-agent-setup.md
+  s_43c5fa49581bcc::t_3449029734f1a0 29
+.claude/agents/code-reviewer.md
+  s_43c5fa49581bcc::t_fc9a8a92f91aa1 6
+.claude/agents/test-writer.md
+  s_43c5fa49581bcc::t_801ee4060255e5 6
+specs/_index.md
+  s_43c5fa49581bcc::t_acac7aaf9517d6 8
+specs/rewards-analysis.md
+  s_43c5fa49581bcc::t_f1652606de1887 28-29
+  s_43c5fa49581bcc::t_d71f1fda3d7712 24-25
+  s_43c5fa49581bcc::t_311a4b769852f8 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a65a7847268e56dfa9dc2f0153d2bdf33570b16c",
+  "prompts": {},
+  "sessions": {
+    "s_43c5fa49581bcc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f34dd928-afd9-4950-9b17-b5e9d98d50f4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ahmet Cirit <93659840+ahmetcirit@users.noreply.github.com>"
+    }
+  }
+}
