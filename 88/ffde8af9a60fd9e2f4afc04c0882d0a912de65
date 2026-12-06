@@ -1,0 +1,26 @@
+prompts/07-agent-setup.md
+  s_43c5fa49581bcc::t_a00f41b212c7f2 17
+  s_43c5fa49581bcc::t_0997244bd71d56 35
+.claude/settings.json
+  s_43c5fa49581bcc::t_366f2a433d00e8 11-14
+README.md
+  s_43c5fa49581bcc::t_22e49ee704cf86 167
+CLAUDE.md
+  s_43c5fa49581bcc::t_cccf9c73a29363 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "88ffde8af9a60fd9e2f4afc04c0882d0a912de65",
+  "prompts": {},
+  "sessions": {
+    "s_43c5fa49581bcc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f34dd928-afd9-4950-9b17-b5e9d98d50f4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ahmet Cirit <93659840+ahmetcirit@users.noreply.github.com>"
+    }
+  }
+}
