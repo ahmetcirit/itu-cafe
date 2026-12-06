@@ -11,11 +11,13 @@ They were run one by one, in this order. After each prompt, we reviewed the diff
 | 4 | [04-unit-tests.md](04-unit-tests.md) | JUnit 5 + Mockito unit tests |
 | 5 | [05-frontend-react.md](05-frontend-react.md) | React UI: login page, menu, star counter, history |
 | 6 | [06-ui-redesign.md](06-ui-redesign.md) | Production-quality redesign: coffee photos, hero, order history |
+| 7 | [07-agent-setup.md](07-agent-setup.md) | Agent setup: `CLAUDE.md`, `specs/`, skills and subagents |
 
 ## What is intentionally missing
 
-The **"free coffee at 10 stars"** reward is not in the base app. We add it live during the demo,
-together with the rules file, a skill and a reviewer subagent.
+The **"free coffee at 10 stars"** reward is not in the base app. We add it live during the demo.
+The agent uses the setup from prompt 7: it reads the rules and specs, uses the skills,
+and hands the work to the `test-writer` and `code-reviewer` subagents.
 
 ## How we wrote these prompts
 

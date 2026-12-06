@@ -137,7 +137,7 @@ Unit tests cover login and purchases (JUnit 5 + Mockito). A Spring context test 
 
 ## How it was built
 
-The app was built by an AI coding agent from six prompts. Each prompt uses the same structure:
+The app was built by an AI coding agent from the prompts below. Each prompt uses the same structure:
 role, context, task, constraints and output.
 
 | # | Prompt | Result |
@@ -148,8 +148,25 @@ role, context, task, constraints and output.
 | 04 | [Unit tests](prompts/04-unit-tests.md) | JUnit 5 + Mockito tests |
 | 05 | [Frontend](prompts/05-frontend-react.md) | React UI connected to the API |
 | 06 | [UI redesign](prompts/06-ui-redesign.md) | Production-quality UI with photos |
+| 07 | [Agent setup](prompts/07-agent-setup.md) | Rules, specs, skills and subagents for the agent |
 
 Every change the agent made was reviewed by a human before it was kept.
+
+## Working with the AI agent
+
+The repository carries the context an agent needs, so it does not depend on what is in our heads.
+
+| Path | What it is | When the agent loads it |
+|------|------------|-------------------------|
+| [`CLAUDE.md`](CLAUDE.md) | Short rules: read the specs first, propose before editing, small steps, tests in the same change | Every session, automatically |
+| [`specs/_index.md`](specs/_index.md) | Router: which spec to read for which task | First thing in every task (a rule in `CLAUDE.md`) |
+| [`specs/`](specs/) | Project knowledge: business rules, API contract, database, frontend and test conventions | Only the files the index points to |
+| [`specs/rewards-analysis.md`](specs/rewards-analysis.md) | Business analysis of the free coffee reward, with acceptance criteria | When the reward is built |
+| [`.claude/skills/`](.claude/skills/) | Step-by-step know-how: `add-db-change`, `add-backend-endpoint`, `write-unit-tests`, `add-frontend-feature` | When a task matches the skill's description |
+| [`.claude/agents/`](.claude/agents/) | Subagents with their own context: `code-reviewer` (read-only) and `test-writer` | When the main agent hands work to them |
+| [`.claude/settings.json`](.claude/settings.json) | Permissions: tests and read-only git allowed, `git push` denied, edits need approval | Every session |
+
+Personal settings (for example `JAVA_HOME`) go in `.claude/settings.local.json`, which is not committed.
 
 ## Not included on purpose
 
