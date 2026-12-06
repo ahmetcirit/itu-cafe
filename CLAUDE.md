@@ -18,7 +18,7 @@ Backend: Spring Boot 3.5, Java 21, JPA, H2 in-memory (`backend/`). Frontend: Rea
 - When you change a rule, contract or table that a spec describes, update that spec in the same change.
 - Prefer what Spring Boot and React already give us over custom code.
 - Do not add a dependency without asking first.
-- Never commit or push. The human does that.
+- Commit or push only when the human explicitly asks. When a task is done, stop so the human can review the diff.
 
 ## Commands
 

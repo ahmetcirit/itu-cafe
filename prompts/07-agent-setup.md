@@ -14,7 +14,7 @@ Task:
      start the first answer with "Specs read: …".
    - How we work: propose the approach first for non-trivial changes, small steps,
      tests in the same change, update specs with the code, no new dependencies without asking,
-     never commit or push.
+     commit or push only when the human explicitly asks.
    - The commands to test, build and start the apps.
 2. specs/ (repo root): project knowledge, read on demand.
    - _index.md: a router table "task → which spec files to read".
@@ -32,7 +32,7 @@ Task:
    - test-writer: writes and runs unit tests, changes test code only, reports bugs instead of
      weakening tests.
 5. .claude/settings.json: allow read-only git commands, tests and the frontend build;
-   deny git push and reading .env files. File edits still need approval.
+   always ask before git commit and git push; deny reading .env files. File edits still need approval.
 
 Constraints:
 - Do NOT implement the reward. Only describe it in rewards-analysis.md.

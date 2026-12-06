@@ -8,8 +8,11 @@
       "Bash(./mvnw.cmd test *)",
       "Bash(npm run build *)"
     ],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)"
+    ],
     "deny": [
-      "Bash(git push *)",
       "Read(./.env)",
       "Read(./.env.*)"
     ]

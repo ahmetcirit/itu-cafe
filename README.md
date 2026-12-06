@@ -164,7 +164,7 @@ The repository carries the context an agent needs, so it does not depend on what
 | [`specs/rewards-analysis.md`](specs/rewards-analysis.md) | Business analysis of the free coffee reward, with acceptance criteria | When the reward is built |
 | [`.claude/skills/`](.claude/skills/) | Step-by-step know-how: `add-db-change`, `add-backend-endpoint`, `write-unit-tests`, `add-frontend-feature` | When a task matches the skill's description |
 | [`.claude/agents/`](.claude/agents/) | Subagents with their own context: `code-reviewer` (read-only) and `test-writer` | When the main agent hands work to them |
-| [`.claude/settings.json`](.claude/settings.json) | Permissions: tests and read-only git allowed, `git push` denied, edits need approval | Every session |
+| [`.claude/settings.json`](.claude/settings.json) | Permissions: tests and read-only git allowed, `git commit` and `git push` always ask, edits need approval | Every session |
 
 Personal settings (for example `JAVA_HOME`) go in `.claude/settings.local.json`, which is not committed.
 
