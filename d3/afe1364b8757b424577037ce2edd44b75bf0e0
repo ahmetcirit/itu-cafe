@@ -1,0 +1,21 @@
+.gitignore
+  s_43c5fa49581bcc::t_8f73aab8ba32cc 1-44
+README.md
+  s_43c5fa49581bcc::t_606a08a60b557e 1-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d3afe1364b8757b424577037ce2edd44b75bf0e0",
+  "prompts": {},
+  "sessions": {
+    "s_43c5fa49581bcc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f34dd928-afd9-4950-9b17-b5e9d98d50f4",
+        "model": "unknown"
+      },
+      "human_author": "Ahmet Cirit <93659840+ahmetcirit@users.noreply.github.com>"
+    }
+  }
+}
