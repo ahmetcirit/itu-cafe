@@ -1,0 +1,60 @@
+specs/rewards-analysis.md
+  s_43c5fa49581bcc::t_a83700e641f573 1-52
+prompts/07-agent-setup.md
+  s_43c5fa49581bcc::t_6fa51cf679ea44 1-28,30-46
+  s_43c5fa49581bcc::t_cf5a2fcd337070 29
+.claude/skills/add-db-change/SKILL.md
+  s_43c5fa49581bcc::t_7b02707575fd45 1-31
+.claude/skills/add-backend-endpoint/SKILL.md
+  s_43c5fa49581bcc::t_c7bd121134e3a7 1-35
+specs/endpoints.md
+  s_43c5fa49581bcc::t_88c5aefe7b97fd 1-49
+.claude/agents/code-reviewer.md
+  s_43c5fa49581bcc::t_1c0e5e741b70b7 5
+  s_43c5fa49581bcc::t_5a6d295b159856 1-4,6-38
+prompts/README.md
+  s_43c5fa49581bcc::t_604a48156c4222 14,18-20
+specs/backend.md
+  s_43c5fa49581bcc::t_8383e541c8fa4e 1-46
+specs/_index.md
+  s_43c5fa49581bcc::t_5a85e184d9d293 1-26
+README.md
+  s_43c5fa49581bcc::t_297a79b863d608 140
+  s_43c5fa49581bcc::t_4d772b7eb0d1f4 151,155-169
+  s_43c5fa49581bcc::t_dd0e5f76103860 170
+.claude/settings.json
+  s_43c5fa49581bcc::t_b3921b2bd9ffde 1-17
+.claude/skills/add-frontend-feature/SKILL.md
+  s_43c5fa49581bcc::t_c8b2e269b747d1 1-29
+.claude/skills/write-unit-tests/SKILL.md
+  s_43c5fa49581bcc::t_72f7d1207340cc 1-42
+specs/database.md
+  s_43c5fa49581bcc::t_fb2e2b45fc708f 1-63
+specs/loyalty-rules.md
+  s_43c5fa49581bcc::t_a4d686b8b487a9 1-33
+specs/testing.md
+  s_43c5fa49581bcc::t_7d2773693a84e1 1-27
+CLAUDE.md
+  s_43c5fa49581bcc::t_8cd4bd2c055c87 1-32
+.claude/agents/test-writer.md
+  s_43c5fa49581bcc::t_5d4d823c1228a2 1-4,6-28
+  s_43c5fa49581bcc::t_63db202d5c8252 5
+specs/frontend.md
+  s_43c5fa49581bcc::t_fdb1bdd37e7e75 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "39c8702f833a92fca0ecc67e429187b9ff94f21f",
+  "prompts": {},
+  "sessions": {
+    "s_43c5fa49581bcc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f34dd928-afd9-4950-9b17-b5e9d98d50f4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ahmet Cirit <93659840+ahmetcirit@users.noreply.github.com>"
+    }
+  }
+}
