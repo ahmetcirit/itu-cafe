@@ -1,0 +1,86 @@
+backend/src/main/resources/application.yml
+  s_fd85b0231b9dc8::t_c63fe7aae4a8e7 31
+backend/src/test/java/com/example/itucafe/service/PurchaseServiceTest.java
+  s_fd85b0231b9dc8::t_255031bede989a 16
+  s_fd85b0231b9dc8::t_f308a26240889b 122-141
+  s_fd85b0231b9dc8::t_89f97398e3e33d 8
+  s_fd85b0231b9dc8::t_7c1bb1273893ff 68,101-121,142-208
+  s_fd85b0231b9dc8::t_e48ca090920b83 29
+  s_fd85b0231b9dc8::t_f54ef1baf4f4d7 69-81
+backend/src/main/java/com/example/itucafe/dto/UserResponse.java
+  s_fd85b0231b9dc8::t_9caa759dfb0846 5-6
+  s_fd85b0231b9dc8::t_426176ca1fe827 7-9,12-15
+backend/src/main/resources/db/scripts/ddl/04_alter_purchases_add_reward.sql
+  s_fd85b0231b9dc8::t_09a29a7b2ce47a 1-2
+frontend/src/api.js
+  s_fd85b0231b9dc8::t_dfc43fe791b21e 23-24
+frontend/src/styles.css
+  s_fd85b0231b9dc8::t_fb7d5ea824a8b4 245,247
+  s_fd85b0231b9dc8::t_3f23f23e64675e 84-85
+  s_fd85b0231b9dc8::t_e24f6526c8f87e 334
+  s_fd85b0231b9dc8::t_79cc651ccc9991 267-271
+  s_fd85b0231b9dc8::t_2eb49b603701f1 209
+frontend/src/components/Hero.jsx
+  s_fd85b0231b9dc8::t_9b5aaab7b22b6b 1,4
+  s_fd85b0231b9dc8::t_94b5fc8597af9e 28-34
+specs/endpoints.md
+  s_fd85b0231b9dc8::t_0fb3f581445d6a 13
+  s_fd85b0231b9dc8::t_86bf8449092114 27-29,32
+  s_fd85b0231b9dc8::t_523dfa251de8fb 37,41,50-60,62
+specs/database.md
+  s_fd85b0231b9dc8::t_4676c15fb7ade5 58
+.claude/launch.json
+  s_fd85b0231b9dc8::t_f0a465ce50cd4d 7
+  s_fd85b0231b9dc8::t_e5b5546ff1e564 1-6,8-11
+specs/loyalty-rules.md
+  s_fd85b0231b9dc8::t_ff3f215b2a779c 30-45
+backend/src/main/java/com/example/itucafe/service/PurchaseService.java
+  s_fd85b0231b9dc8::t_9862071da1f985 79
+  s_fd85b0231b9dc8::t_ceb2ff37f90422 8,16,26-28,52-77,82
+  s_fd85b0231b9dc8::t_0653d524e576f6 78
+frontend/src/components/CoffeeCard.jsx
+  s_fd85b0231b9dc8::t_d11940cfdc22d6 2,5,23-47
+backend/src/test/java/com/example/itucafe/service/UserServiceTest.java
+  s_fd85b0231b9dc8::t_145206d4e98dc1 1-86
+backend/src/test/java/com/example/itucafe/dto/PurchaseHistoryItemTest.java
+  s_fd85b0231b9dc8::t_0713ec5492fd67 1-43
+frontend/src/components/PurchaseHistory.jsx
+  s_fd85b0231b9dc8::t_d7984664005b82 22-39
+  s_fd85b0231b9dc8::t_ad9de323d3c301 1
+backend/src/main/java/com/example/itucafe/exception/GlobalExceptionHandler.java
+  s_fd85b0231b9dc8::t_d1e4f620329196 25-30
+frontend/src/components/CafePage.jsx
+  s_fd85b0231b9dc8::t_27a4d2a5f6ebae 136-139,141
+  s_fd85b0231b9dc8::t_ed6ac3d2e028c4 15-16,20,33-34,49,63-82
+  s_fd85b0231b9dc8::t_1c986d2b30d545 95-102
+backend/src/main/java/com/example/itucafe/entity/Purchase.java
+  s_fd85b0231b9dc8::t_ee4d9889f5120c 38-40,47-48,53,62
+backend/src/main/java/com/example/itucafe/repository/UserRepository.java
+  s_fd85b0231b9dc8::t_8ecaa6d4e7692d 5-7,14-22
+backend/src/main/java/com/example/itucafe/exception/InsufficientStarsException.java
+  s_fd85b0231b9dc8::t_9b4d2e99b60b80 1-8
+backend/src/main/java/com/example/itucafe/dto/PurchaseHistoryItem.java
+  s_fd85b0231b9dc8::t_49a28cdc28a159 9,14
+backend/src/main/java/com/example/itucafe/controller/PurchaseController.java
+  s_fd85b0231b9dc8::t_5edb3e433b0d9a 29-34
+backend/src/main/java/com/example/itucafe/dto/PurchaseResponse.java
+  s_fd85b0231b9dc8::t_57a64f34ee1707 7
+specs/backend.md
+  s_fd85b0231b9dc8::t_7a3a3ab3a3d74b 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b47d53edeb33139952c3542fcb52f1d7a37bc1df",
+  "prompts": {},
+  "sessions": {
+    "s_fd85b0231b9dc8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4fd77eb-6907-4f2a-a2a9-4cc91f18274b",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Ahmet Cirit <93659840+ahmetcirit@users.noreply.github.com>"
+    }
+  }
+}
